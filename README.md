@@ -83,7 +83,10 @@ python3 src/harness.py --fable5
 | runtime receipts | ✓ | ✓ | ✓ | ✓ |
 
 Prompt-level mitigations only help where the *model sees the failure*.
-Exactly-once behavior is a property of the execution substrate, not the model.
+In these scripted runs, only stable keys and runtime receipts cover every
+retry pattern. With real models, the text an agent receives after a failure
+(the error message or a resume note) also changes how often it repeats a
+committed action; see the paper.
 
 ## Leaderboard
 
